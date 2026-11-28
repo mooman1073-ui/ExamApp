@@ -1,0 +1,28 @@
+:root {
+  --color-brand: #155dfc;
+  --color-brand-active: #1447e6;
+  --color-brand-surface: #eff6ff;
+  --color-brand-tile: #dbeafe;
+  --color-brand-border: #bedbff;
+  --color-page: #f9fafb;
+  --color-surface: #ffffff;
+  --color-text: #18181b;
+  --color-muted: #52525b;
+  --color-border: #e4e4e7;
+  --color-danger: #b91c1c;
+  --color-success: #047857;
+  --color-admin-sidebar: #1f2937;
+  --color-admin-active: #374151;
+  --color-admin-page: #f3f4f6;
+  --color-inverse-muted: #e5e7eb;
+  --color-success-solid: #00bc7d;
+  --color-success-soft: #ecfdf5;
+  --color-danger-soft: #fef2f2;
+  --color-danger-solid: #e7000b;
+  --color-overlay: rgb(0 0 0 / .55);
+  --color-neutral-button: #e5e7eb;
+  --color-auth-glow: #c7e1ff;
+  --color-field-label: #71717a;
+  --font-heading: "Inter Variable", Inter, Arial, Helvetica, sans-serif;
+  --font-detail: "Geist Mono Variable", monospace;
+}
